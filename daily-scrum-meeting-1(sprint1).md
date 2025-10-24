@@ -10,5 +10,5 @@ Date: 24/10/2025
 
 ### Antora : 
 
-### Khadija : 
+### Khadija : I have downloaded and installed android studio and I have taken responsibility of designing account create, reset password and email verification. I will start designing these three screens from today.
 
