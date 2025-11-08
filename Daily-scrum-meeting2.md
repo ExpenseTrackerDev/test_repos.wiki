@@ -8,6 +8,6 @@ Date: 27-10-25
 
 ### Noushin: I have done my designing part with android studio for settings and update profile frontend design . Also I am designing my another part report page. so ,next I will complete the report designing and do the logical part of frontend design for all these screens.
 
-### Khadija:
+### Khadija: I have done my designing part with android studio for create new account and email verification. Also I am designing another part reset password and I will do the logical part of frontend design for all these screens.
 
 ### Antora:
